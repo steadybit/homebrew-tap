@@ -6,25 +6,25 @@ cask "steadybit" do
     end
   end
 
-  version "6.5.0"
+  version "6.6.0"
 
   on_macos do
     on_arm do
-      sha256 "f4a424e81112f7259bfda7ead7a33b5e56eddd57dcc24d80bfb6dd10c665d0d2"
+      sha256 "1c6aa4ae467ea9b2fbba0466e925dbd0f4dac0d49d8372e754f0ab7de74b4117"
       url "https://github.com/steadybit/cli/releases/download/v#{version}/steadybit_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3a4402bb90f3ffad4942530995fc081d11347aa379f424fedd08be50cf4f7ae0"
+      sha256 "6f13af73aabaaa4fb8797b951198a4a18a28c3d38d0ad04b6a168a6a454c62b3"
       url "https://github.com/steadybit/cli/releases/download/v#{version}/steadybit_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "321f7305ed5a16f38a9fe3c41515f9b6ab38c98119b9f03f1b354a2b5aae07e3"
+      sha256 "12ca36610803de3ef260c53266fce0b3bbdecb656dab083a0d24b395e84eaf69"
       url "https://github.com/steadybit/cli/releases/download/v#{version}/steadybit_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "698fa8677ebfe9c8666cb9f989eae9a4325c9cf6e3f8d1e98d279844429ab671"
+      sha256 "6b7dc4709bd103a267da0fde6b85e13cd547fefd07cad7441b5ed059c438682e"
       url "https://github.com/steadybit/cli/releases/download/v#{version}/steadybit_linux_amd64.tar.gz"
     end
   end
